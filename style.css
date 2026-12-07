@@ -348,3 +348,5 @@ footer { margin-top: 120px; border-top: 1px solid var(--line); padding-block: 56
 .logo { align-items: stretch; gap: 7px; }
 .logo b { display: flex; justify-content: space-between; font-weight: 800; font-size: 40px; letter-spacing: 0; padding-left: 0; line-height: .85; }
 .logo i { display: block; text-align: center; font-weight: 400; font-size: 8px; letter-spacing: .2em; padding-left: .2em; }
+
+.fine > span:first-child { max-width: 52em; line-height: 1.55; }
